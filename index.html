@@ -1,20 +1,183 @@
 <head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Luckiest+Guy&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --leo-colour : rgb(221, 173, 181);
+            --kos-colour : rgb(2, 2, 95);
+            --text-colour : rgb(7, 1, 91);
+        }
+        body {
+            background-image: linear-gradient(to right,var(--kos-colour),var(--kos-colour), var(--leo-colour),var(--leo-colour));
+            display: flex;
+            justify-content: center;
+
+            color: var(--text-colour);
+        }
+
+        i, dt {
+            padding: 5px;
+        }
+
+        a {
+            color: var(--text-colour);
+        }
+
+        a:hover {
+            color: var(--kos-colour);
+            text-shadow: 0 0 4px rgba(245, 245, 245, 0.75);
+            font-weight: bold;
+
+        }
+
+        dt {
+            font-size: larger;
+        }
+
+
+        .container {
+            position: relative;
+            text-shadow: 0 0 4px rgba(245, 245, 245, 0.75);
+
+            background-color: rgba(240, 248, 255, 0.4);
+            background-image: url(./leo-kos.png);
+            background-blend-mode: hue;
+            background-repeat: no-repeat;
+            background-size: auto 95%;
+            background-position: bottom;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 45%;
+            /* min-width: 400px; */
+            
+            padding: 5px;
+            border: 5px solid rgba(0, 0, 139, 0.35);
+            border-radius: 8px;
+        }
+
+
+        .luckiest-guy-regular {
+            font-family: "Luckiest Guy", cursive;
+            font-weight: 700;
+            font-style: normal;
+        }
+
+        .happy-monkey-regular {
+            font-family: "Happy Monkey", system-ui;
+            font-weight: 600;
+            font-style: normal;
+        }
+
+        .content {
+            width: 90%;
+            margin: auto;
+        }
+
+        #title-container {
+            padding: 5px;
+        }
+
+        #heading-container {
+            padding: 10%;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: baseline;
+
+            font-size: x-large;
+
+            min-height: 33%;
+
+        }
+
+        #title-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        #sub-title-container {
+            max-width: 90%;
+            text-align: center;
+            padding-top: 15%;
+        }
+
+
+        #info-container {
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+
+            position: absolute;
+            
+            margin: auto;
+            bottom: 10%;
+            left: 8%;
+            right: 8%;
+        }
+
+
+    </style>
 
 </head>
 
+
 <body>
-    <h1>
-        PARTY TIME!
-    </h1>
-    <h2>
-        Please join us to celebrate Leo and Kos's 5th birthday.
-    </h2>
-    <img src="./birthday-boys.jpg" width="500">
-    <div>
-        <li>
-            <ul>Date: 9th Jan 2027</ul>
-            <ul>Venue: Two Roxas Tower</ul>
-            <ul>RSVP: jessica.r.sinclair@gmail.com</ul>
-        </li>
-    </div>
+        <div class="container">
+            
+                <div id="heading-container">
+
+                    <div id="title-container" class="content">
+
+                        <div id="leo-container">
+                            <h1 class="luckiest-guy-regular">
+                                Leo
+                            </h1>
+                        </div>
+                        
+                        <div>
+                            <h1 class="luckiest-guy-regular">
+                                &
+                            </h1>
+                        </div>
+                        
+                        <div id="kos-container">
+                            <h1 class="luckiest-guy-regular">
+                                Kos
+                            </h1>
+                        </div>
+
+                    </div>
+
+                    <div id="sub-title-container" class="content">
+                        
+                        <h2 class="happy-monkey-regular">
+                            Please join us to celebrate the boys' 5th birthday!
+                        </h2>
+
+                    </div>
+
+                </div>
+
+                <div id="info-container" class="content">
+                    <div>
+                        <dl class="happy-monkey-regular">
+                            <dt><i class="material-icons">calendar_month</i>9th Jan 2027, 10:00-13:00</dt>
+                            <dt><i class="material-icons">share_location</i><a href="geo:14.560268859056663, 121.02819919496073" target="_blank">Social Hall 1 and 2, Roxas Triangle Towers, Cruzada Street, Makati</a ></dt>
+                            <dt><i class="material-icons">app_registration</i><a href="https://forms.gle/kt2eWcUwcff94CSEA" target="_blank">Response form</a> ( by 20th Dec 2026)</dt>
+                            <!-- number of kids and adults - swimming? -->
+                            <!-- Swimming caveats - pool avail, but require supervision -->
+                        </dl>
+                    </div>
+                </div>
+
+        </div>
 </body>
