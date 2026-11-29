@@ -4,12 +4,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Luckiest+Guy&display=swap" rel="stylesheet">
 
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <style>
 
         :root {
             --leo-colour : rgb(221, 173, 181);
-            --kos-colour : rgb(2, 2, 95);
-            --text-colour : rgb(7, 1, 91);
+            --kos-colour : rgb(59, 1, 153);
+            --text-colour : rgb(4, 0, 52);
         }
         body {
             background-image: linear-gradient(to right,var(--kos-colour),var(--kos-colour), var(--leo-colour),var(--leo-colour));
@@ -29,8 +31,8 @@
 
         a:hover {
             color: var(--kos-colour);
-            text-shadow: 0 0 4px rgba(245, 245, 245, 0.75);
-            font-weight: bold;
+            text-shadow: 0 0 4px var(--leo-colour);
+            font-weight: 600;
 
         }
 
@@ -43,9 +45,9 @@
             position: relative;
             text-shadow: 0 0 4px rgba(245, 245, 245, 0.75);
 
-            background-color: rgba(240, 248, 255, 0.4);
+            background-color: rgba(240, 248, 255, 0.5);
             background-image: url(./leo-kos.png);
-            background-blend-mode: hue;
+            background-blend-mode: lighten;
             background-repeat: no-repeat;
             background-size: auto 95%;
             background-position: bottom;
@@ -54,7 +56,7 @@
             flex-direction: column;
             justify-content: space-between;
             width: 45%;
-            /* min-width: 400px; */
+            min-width: 570px;
             
             padding: 5px;
             border: 5px solid rgba(0, 0, 139, 0.35);
@@ -79,9 +81,6 @@
             margin: auto;
         }
 
-        #title-container {
-            padding: 5px;
-        }
 
         #heading-container {
             padding: 10%;
@@ -101,6 +100,9 @@
             flex-direction: row;
             justify-content: space-around;
             align-items: center;
+
+            font-size: 2rem;
+            padding: 5px;
         }
 
         #sub-title-container {
@@ -116,6 +118,9 @@
             flex-direction: column;
             justify-content: space-around;
 
+            font-size: 1rem;
+            font-weight: 500;
+
             position: absolute;
             
             margin: auto;
@@ -123,6 +128,40 @@
             left: 8%;
             right: 8%;
         }
+
+    @media screen and (max-width: 600px) {
+        .container {
+            border: 2px solid red;
+
+            min-width: 95%;
+            }
+        
+        #heading-container {
+            padding: 5%;
+        }
+        
+        .luckiest-guy-regular {
+            font-weight: 600;
+        }
+
+        .happy-monkey-regular {
+            font-weight: 300;
+        }
+
+        #title-container {
+            font-size: 1.5rem;
+        }
+
+
+        #info-container {
+            font-size: 1rem;
+            
+            bottom: 5%;
+            left: 4%;
+            right: 4%;
+        }
+
+    }
 
 
     </style>
