@@ -19,6 +19,7 @@
             justify-content: center;
 
             color: var(--text-colour);
+            max-height: 750px;
         }
 
         i, dt {
@@ -141,27 +142,32 @@
     @media screen and (max-width: 600px) {
         .container {
             min-width: 95%;
+            justify-content:first baseline
             }
-        
-        #heading-container {
-            padding: 5%;
-        }
-        
+
         .happy-monkey-regular {
             font-weight: 300;
         }
 
         #title-container {
-            font-size: 1.5rem;
+            font-size: 40px;
         }
 
+        #heading-container {
+            padding: 10px;
+            font-size: 30px;
+        }
+
+        #sub-title-container {
+            padding-top: 10%;
+        }
 
         #info-container {
-            font-size: 1rem;
+            font-size: 22px;
             
-            bottom: 5%;
-            left: 4%;
-            right: 4%;
+            /* bottom: 8%; */
+            /* left: 4%;
+            right: 4%; */
         }
 
     }
