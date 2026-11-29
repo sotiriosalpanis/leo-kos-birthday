@@ -10,7 +10,7 @@
 
         :root {
             --leo-colour : rgb(221, 173, 181);
-            --kos-colour : rgb(59, 1, 153);
+            --kos-colour : rgb(52, 2, 152);
             --text-colour : rgb(4, 0, 52);
         }
         body {
@@ -43,7 +43,7 @@
 
         .container {
             position: relative;
-            text-shadow: 0 0 4px rgba(245, 245, 245, 0.75);
+            text-shadow: 0 0 12px rgba(245, 245, 245, 0.75);
 
             background-color: rgba(240, 248, 255, 0.5);
             background-image: url(./leo-kos.png);
@@ -55,13 +55,22 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+            height: 100vh;
             width: 45%;
             min-width: 570px;
             
             padding: 5px;
-            border: 5px solid rgba(0, 0, 139, 0.35);
-            border-radius: 8px;
+
+            border-width: 4px;
+            border-style: solid;
+            border-image: 
+                linear-gradient(
+                to bottom, 
+                var(--text-colour), 
+                var(--leo-colour)
+                ) 1 100%;
         }
+        
 
 
         .luckiest-guy-regular {
@@ -131,8 +140,6 @@
 
     @media screen and (max-width: 600px) {
         .container {
-            border: 2px solid red;
-
             min-width: 95%;
             }
         
@@ -140,10 +147,6 @@
             padding: 5%;
         }
         
-        .luckiest-guy-regular {
-            font-weight: 600;
-        }
-
         .happy-monkey-regular {
             font-weight: 300;
         }
@@ -209,9 +212,9 @@
                 <div id="info-container" class="content">
                     <div>
                         <dl class="happy-monkey-regular">
-                            <dt><i class="material-icons">calendar_month</i>9th Jan 2027, 10:00-13:00</dt>
+                            <dt><i class="material-icons">calendar_month</i>Sat, 9th Jan 2027, 10-13:00</dt>
                             <dt><i class="material-icons">share_location</i><a href="geo:14.560268859056663, 121.02819919496073" target="_blank">Social Hall 1 and 2, Roxas Triangle Towers, Cruzada Street, Makati</a ></dt>
-                            <dt><i class="material-icons">app_registration</i><a href="https://forms.gle/kt2eWcUwcff94CSEA" target="_blank">Response form</a> ( by 20th Dec 2026)</dt>
+                            <dt><i class="material-icons">app_registration</i><a href="https://forms.gle/kt2eWcUwcff94CSEA" target="_blank">RSVP</a> - no later than 20th Dec 2026</dt>
                             <!-- number of kids and adults - swimming? -->
                             <!-- Swimming caveats - pool avail, but require supervision -->
                         </dl>
