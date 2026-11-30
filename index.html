@@ -11,8 +11,11 @@
         :root {
             --leo-colour : rgb(221, 173, 181);
             --kos-colour : rgb(52, 2, 152);
-            --text-colour : rgb(4, 0, 52);
+            --text-colour : rgb(5, 2, 40);
         }
+
+
+
         body {
             background-image: linear-gradient(to right,var(--kos-colour),var(--kos-colour), var(--leo-colour),var(--leo-colour));
             display: flex;
@@ -68,7 +71,7 @@
                 linear-gradient(
                 to bottom, 
                 var(--text-colour), 
-                var(--leo-colour)
+                rgba(0, 0, 0, 0.15)
                 ) 1 100%;
         }
         
@@ -139,9 +142,13 @@
             right: 8%;
         }
 
+        #rsvp {
+            font-weight: 800;
+        }
+
     @media screen and (max-width: 600px) {
         .container {
-            min-width: 95%;
+            min-width: 98%;
             justify-content:first baseline
             }
 
@@ -150,12 +157,12 @@
         }
 
         #title-container {
-            font-size: 40px;
+            font-size: 2rem;
         }
 
         #heading-container {
             padding: 10px;
-            font-size: 30px;
+            font-size: 1.5rem;
         }
 
         #sub-title-container {
@@ -163,14 +170,38 @@
         }
 
         #info-container {
-            font-size: 22px;
-            
-            /* bottom: 8%; */
-            /* left: 4%;
-            right: 4%; */
+            font-size: 1rem;
+        
         }
 
     }
+
+    @media screen and (max-height: 600px) and (orientation: landscape) {
+
+        #title-container,
+        #sub-title-container {
+            font-size: 1rem;
+        }
+    
+        .container {
+            min-width: 99vw;
+        }
+
+        #heading-container {
+            padding: 3%;   
+        }
+
+        #sub-title-container {
+            padding-top: 3%;
+        }
+
+        #info-container {
+            font-size: 0.75rem;
+            justify-content: flex-start;
+        }
+
+    }
+
 
 
     </style>
@@ -220,9 +251,7 @@
                         <dl class="happy-monkey-regular">
                             <dt><i class="material-icons">calendar_month</i>Sat, 9th Jan 2027, 10-13:00</dt>
                             <dt><i class="material-icons">share_location</i><a href="geo:14.560268859056663, 121.02819919496073" target="_blank">Social Hall 1 and 2, Roxas Triangle Towers, Cruzada Street, Makati</a ></dt>
-                            <dt><i class="material-icons">app_registration</i><a href="https://forms.gle/kt2eWcUwcff94CSEA" target="_blank">RSVP</a> - no later than 20th Dec 2026</dt>
-                            <!-- number of kids and adults - swimming? -->
-                            <!-- Swimming caveats - pool avail, but require supervision -->
+                            <dt><i class="material-icons">app_registration</i>Please complete RSVP <a href="https://forms.gle/kt2eWcUwcff94CSEA" target="_blank" id="rsvp">form</a> by 20th Dec 2026</dt>
                         </dl>
                     </div>
                 </div>
